@@ -7,9 +7,9 @@ const GIFTS = [
     ribbonDark: "#8c3235",
     recipient: "Lisa",
     item: {
-      title: "iPhone 14",
-      image: "assets/iphone-14.svg",
-      text: "Kjære Lisa! Årets gave er en helt ny iPhone 14 – midnatt, selvfølgelig. Nå kan du ta enda finere bilder av alle juleøyeblikkene. God jul!"
+      title: "iPhone 18",
+      image: "assets/iphone-18.svg",
+      text: "Kjære Lisa! Årets gave er en iPhone 18 i midnatt. Den lanseres i mars 2027, så nå kan du glede deg til enda finere bilder av alle juleøyeblikkene som kommer. God jul!"
     }
   },
   {
