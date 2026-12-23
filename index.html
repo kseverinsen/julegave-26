@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>En liten julegave</title>
+  <meta name="description" content="En virtuell julegave – velg en gave under treet og se om den er til deg.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="scene">
+    <header class="scene__header">
+      <p class="eyebrow">God jul</p>
+      <h1>En liten julegave</h1>
+      <p class="intro">Det ligger gaver under treet. Velg en, og se om den er til deg.</p>
+    </header>
+
+    <div class="room">
+      <svg class="room__bg" viewBox="0 0 1200 700" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <defs>
+          <linearGradient id="wallGrad" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#f3ecdf"/>
+            <stop offset="1" stop-color="#e9dfcf"/>
+          </linearGradient>
+          <radialGradient id="lampGlow" cx="0.5" cy="0.5" r="0.5">
+            <stop offset="0" stop-color="#f4d58a" stop-opacity=".55"/>
+            <stop offset="1" stop-color="#f4d58a" stop-opacity="0"/>
+          </radialGradient>
+          <radialGradient id="starGlow" cx="0.5" cy="0.5" r="0.5">
+            <stop offset="0" stop-color="#e9c887" stop-opacity=".8"/>
+            <stop offset="1" stop-color="#e9c887" stop-opacity="0"/>
+          </radialGradient>
+        </defs>
+
+        <rect x="0" y="0" width="1200" height="540" fill="url(#wallGrad)"/>
+        <rect x="0" y="540" width="1200" height="160" fill="#d8c3a5"/>
+        <rect x="0" y="532" width="1200" height="10" fill="#e6dccb"/>
+        <path d="M0 585 H1200 M0 635 H1200 M0 682 H1200" stroke="#c9b08f" stroke-width="2"/>
+        <path d="M220 540 V585 M560 585 V635 M900 540 V585 M320 635 V682 M1050 635 V682 M140 585 V635 M740 635 V682" stroke="#c9b08f" stroke-width="2"/>
+        <ellipse cx="600" cy="622" rx="340" ry="54" fill="#ece4d6" stroke="#ddd2bf" stroke-width="2"/>
+
+        <g>
+          <rect x="120" y="120" width="110" height="140" fill="#faf6ee" stroke="#c7b899" stroke-width="6"/>
+          <path d="M150 230 V180 Q175 140 200 180 V230" fill="none" stroke="#b4635a" stroke-width="4"/>
+          <circle cx="175" cy="165" r="12" fill="none" stroke="#c8a165" stroke-width="4"/>
+          <rect x="258" y="152" width="90" height="108" fill="#faf6ee" stroke="#c7b899" stroke-width="6"/>
+          <path d="M280 236 L302 186 L326 236 Z" fill="none" stroke="#2c4a34" stroke-width="4"/>
+        </g>
+
+        <g>
+          <line x1="960" y1="0" x2="960" y2="152" stroke="#3a3f44" stroke-width="3"/>
+          <path d="M908 202 Q960 118 1012 202 Z" fill="#3a3f44"/>
+          <ellipse cx="960" cy="202" rx="52" ry="10" fill="#f4d58a"/>
+          <ellipse cx="960" cy="238" rx="98" ry="66" fill="url(#lampGlow)"/>
+        </g>
+
+        <g>
+          <rect x="100" y="544" width="12" height="28" rx="4" fill="#8a6a4a"/>
+          <rect x="360" y="544" width="12" height="28" rx="4" fill="#8a6a4a"/>
+          <rect x="86" y="356" width="300" height="112" rx="26" fill="#e0d8c8"/>
+          <rect x="76" y="448" width="320" height="96" rx="20" fill="#d6ccba"/>
+          <rect x="96" y="426" width="140" height="46" rx="14" fill="#e7dfd0"/>
+          <rect x="246" y="426" width="140" height="46" rx="14" fill="#e7dfd0"/>
+          <rect x="66" y="396" width="34" height="142" rx="16" fill="#dcd3c2"/>
+          <rect x="372" y="396" width="34" height="142" rx="16" fill="#dcd3c2"/>
+          <rect x="130" y="386" width="56" height="56" rx="12" fill="#b4635a" transform="rotate(-8 158 414)"/>
+          <rect x="292" y="390" width="52" height="52" rx="12" fill="#c8a165" transform="rotate(6 318 416)"/>
+        </g>
+
+        <g>
+          <rect x="856" y="546" width="12" height="26" rx="4" fill="#8a6a4a"/>
+          <rect x="1004" y="546" width="12" height="26" rx="4" fill="#8a6a4a"/>
+          <rect x="846" y="380" width="180" height="122" rx="26" fill="#d3a954"/>
+          <rect x="836" y="472" width="200" height="74" rx="18" fill="#c79a45"/>
+          <rect x="826" y="428" width="28" height="118" rx="14" fill="#cb9f4d"/>
+          <rect x="1018" y="428" width="28" height="118" rx="14" fill="#cb9f4d"/>
+          <rect x="880" y="416" width="48" height="48" rx="12" fill="#f0e6d8" transform="rotate(-5 904 440)"/>
+        </g>
+
+        <g>
+          <ellipse cx="786" cy="550" rx="24" ry="7" fill="#8a6a4a"/>
+          <rect x="782" y="486" width="8" height="64" fill="#8a6a4a"/>
+          <ellipse cx="786" cy="486" rx="36" ry="11" fill="#9a7a55"/>
+          <rect x="780" y="452" width="12" height="30" rx="3" fill="#f4ead8"/>
+          <ellipse class="flame" cx="786" cy="443" rx="5" ry="8" fill="#e8a94e"/>
+          <circle class="flame-glow" cx="786" cy="446" r="26" fill="url(#lampGlow)"/>
+        </g>
+
+        <g>
+          <rect x="586" y="540" width="28" height="46" fill="#6b4f35"/>
+          <polygon points="600,160 524,306 676,306" fill="#33523c"/>
+          <polygon points="600,240 492,424 708,424" fill="#2c4a34"/>
+          <polygon points="600,342 462,548 738,548" fill="#24402c"/>
+          <g fill="#f4d58a">
+            <circle class="twinkle" cx="560" cy="282" r="5"/>
+            <circle class="twinkle" cx="642" cy="282" r="5"/>
+            <circle class="twinkle" cx="600" cy="322" r="5"/>
+            <circle class="twinkle" cx="542" cy="382" r="5"/>
+            <circle class="twinkle" cx="602" cy="402" r="5"/>
+            <circle class="twinkle" cx="662" cy="382" r="5"/>
+            <circle class="twinkle" cx="512" cy="482" r="5"/>
+            <circle class="twinkle" cx="582" cy="502" r="5"/>
+            <circle class="twinkle" cx="652" cy="492" r="5"/>
+            <circle class="twinkle" cx="712" cy="502" r="5"/>
+          </g>
+          <circle cx="600" cy="162" r="36" fill="url(#starGlow)"/>
+          <polygon points="600,128 609,152 634,152 613,167 621,192 600,178 579,192 587,167 566,152 591,152" fill="#d9b36a"/>
+        </g>
+      </svg>
+
+      <div class="gifts" id="gifts"></div>
+    </div>
+
+    <p class="scene__hint">Noen gaver har en navnelapp – skriv navnet for å åpne den.</p>
+
+    <footer class="scene__footer">Laget med kjærlighet · God jul</footer>
+  </main>
+
+  <div class="overlay" id="overlay" hidden>
+    <div class="overlay__backdrop" id="backdrop"></div>
+    <button class="overlay__close" id="closeBtn" aria-label="Lukk gave">✕</button>
+    <div class="overlay__stage" id="stage">
+      <div class="big-gift" id="bigGift"></div>
+      <div class="panel">
+        <form class="name-form" id="nameForm">
+          <label class="name-form__label" for="nameInput">Hvem er gaven til?</label>
+          <p class="name-form__sub">Skriv navnet som står på lappen.</p>
+          <div class="name-form__row">
+            <input class="name-form__input" id="nameInput" type="text" placeholder="Skriv navn her" autocomplete="off" aria-describedby="hint">
+            <button class="name-form__button" type="submit">Åpne gaven</button>
+          </div>
+          <p class="name-form__hint" id="hint" role="status"></p>
+        </form>
+        <p class="note" id="note" hidden>Denne gaven er fortsatt en hemmelighet.<br>Kom tilbake litt nærmere jul!</p>
+        <div class="reveal" id="reveal" hidden>
+          <p class="reveal__to" id="revealTo"></p>
+          <img class="reveal__image" id="revealImage" src="" alt="">
+          <h2 class="reveal__title" id="revealTitle"></h2>
+          <p class="reveal__text" id="revealText"></p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
