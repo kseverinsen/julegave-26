@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="660" viewBox="0 0 360 660" role="img" aria-label="iPhone 18 i midnatt">
+  <defs>
+    <linearGradient id="frame" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4a5262"/>
+      <stop offset="0.5" stop-color="#2e3440"/>
+      <stop offset="1" stop-color="#3d4452"/>
+    </linearGradient>
+    <linearGradient id="wallpaper" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7aa1d2"/>
+      <stop offset="0.45" stop-color="#9d8fc7"/>
+      <stop offset="0.75" stop-color="#c99bb0"/>
+      <stop offset="1" stop-color="#e8b4a0"/>
+    </linearGradient>
+    <linearGradient id="gloss" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.16"/>
+      <stop offset="0.5" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="screenClip">
+      <rect x="52" y="36" width="256" height="554" rx="34"/>
+    </clipPath>
+  </defs>
+
+  <ellipse cx="180" cy="626" rx="118" ry="12" fill="#2b2b28" opacity="0.1"/>
+
+  <rect x="34" y="154" width="6" height="46" rx="3" fill="#2a2f3a"/>
+  <rect x="34" y="218" width="6" height="72" rx="3" fill="#2a2f3a"/>
+  <rect x="34" y="304" width="6" height="72" rx="3" fill="#2a2f3a"/>
+  <rect x="320" y="236" width="6" height="96" rx="3" fill="#2a2f3a"/>
+
+  <rect x="40" y="24" width="280" height="574" rx="46" fill="url(#frame)"/>
+  <rect x="46" y="30" width="268" height="562" rx="40" fill="#10131a"/>
+  <rect x="52" y="36" width="256" height="554" rx="34" fill="url(#wallpaper)"/>
+
+  <g clip-path="url(#screenClip)">
+    <circle cx="110" cy="170" r="70" fill="#ffffff" opacity="0.14"/>
+    <circle cx="270" cy="300" r="90" fill="#ffffff" opacity="0.1"/>
+    <circle cx="130" cy="480" r="110" fill="#5b6c9d" opacity="0.18"/>
+    <circle cx="280" cy="540" r="62" fill="#ffffff" opacity="0.12"/>
+    <path d="M52 390 Q 180 300 308 410 V 590 H 52 Z" fill="#3d4a6b" opacity="0.25"/>
+    <rect x="52" y="36" width="256" height="554" fill="url(#gloss)"/>
+  </g>
+
+  <rect x="146" y="52" width="68" height="20" rx="10" fill="#10131a"/>
+  <circle cx="202" cy="62" r="5" fill="#1d2430"/>
+  <rect x="156" y="572" width="48" height="5" rx="2.5" fill="#ffffff" opacity="0.85"/>
+</svg>

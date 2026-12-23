@@ -349,9 +349,12 @@ h1 {
 
 .reveal__image {
   display: block;
-  width: min(230px, 62vw);
+  width: auto;
   height: auto;
+  max-width: min(230px, 62vw);
+  max-height: 44vh;
   margin: 0 auto 20px;
+  object-fit: contain;
 }
 
 .reveal__title {
